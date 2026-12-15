@@ -1,0 +1,62 @@
+# Welcome to PEACOCK 🦚
+
+**PEACOCK** is an AI-native programming language with **Sanskrit source syntax**
+(`.सूत्र`), a verified bytecode compiler (`.बीज`), a capability-sandboxed VM, its own
+tensor/autodiff/transformer engine, and a CPU graphics stack — all implemented in
+pure Python 3.11+ with **zero third-party dependencies**.
+
+> **Status:** v0.5.0 "Fledgling" — a tested, working 0.4 subset. Not self-hosting
+> yet; several roadmap phases are partial. See [Roadmap & Status](Roadmap-and-Status.md).
+
+## 🚀 60-second start
+
+```bash
+git clone https://github.com/Raghav549/Peacock.git && cd Peacock
+./bin/peacock version
+./bin/peacock run examples/hello.सूत्र        # Hello from PEACOCK
+./bin/peacock run examples/xor.सूत्र --grant गणना  # trains to accuracy 1.0
+./bin/peacock test                            # 788 tests
+```
+
+## 📚 Wiki navigation
+
+### Learn
+| Page | Covers |
+| --- | --- |
+| [Getting Started](Getting-Started.md) | Installation, first program, examples, grants |
+| [Language Syntax](Language-Syntax.md) | Types, declarations, control flow, generics, errors |
+| [Sanskrit Grammar](Sanskrit-Grammar.md) | Vocabulary, Unicode rules, व्याकरण engine, boundaries |
+| [Tutorials](Tutorials.md) | Walkthroughs: tour, XOR net, tensors, aurora, 3D, UI |
+
+### Build
+| Page | Covers |
+| --- | --- |
+| [Compiler](Compiler.md) | Lexer → parser → types → PIR → `.बीज`, verifier, optimiser |
+| [Runtime](Runtime.md) | VM frames, values, faults, budgets, determinism |
+| [AI Engine](AI-Engine.md) | Tensors, autodiff, training, model format |
+| [Transformers](Transformers.md) | Attention, multi-head, blocks, causal/cross/decoder |
+| [Graphics](Graphics.md) | Colour science, rasteriser, UI, 3D, motion |
+| [CLI Reference](CLI-Reference.md) | Every command, grants, exit codes |
+| [API Reference](API-Reference.md) | Python embedding surface |
+
+### Ship
+| Page | Covers |
+| --- | --- |
+| [Security](Security.md) | Capability model, sandbox, threat model |
+| [Contributing](Contributing.md) | Evidence-first workflow, tests, design issues |
+| [Troubleshooting](Troubleshooting.md) | Common errors, fixes, FAQ |
+| [Roadmap & Status](Roadmap-and-Status.md) | What works, what doesn't, what's next |
+
+## 🖼️ See it running
+
+Real captured output lives in the
+[repository README](https://github.com/Raghav549/Peacock#-screenshots):
+CLI session, aurora gradient rendered by `examples/aurora.सूत्र`, 3D scene
+(588 triangles), and presented animation frames.
+
+## 🔗 Elsewhere
+
+- [Repository](https://github.com/Raghav549/Peacock) ·
+  [Releases](https://github.com/Raghav549/Peacock/releases) ·
+  [Issue tracker](https://github.com/Raghav549/Peacock/issues) ·
+  [Documentation index](https://github.com/Raghav549/Peacock/blob/main/docs/README.md)
