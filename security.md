@@ -1,9 +1,13 @@
 # Security & Capabilities
 
-[Home](Home.md) · [Runtime](Runtime.md) · [Contributing](Contributing.md)
+The bootstrap rejects arbitrary byte-file paths. See [backend-specific limits](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/security/capabilities.md).
 
-Reference: [`docs/security/capabilities.md`](https://github.com/Raghav549/Peacock/blob/main/docs/security/capabilities.md)
-· Policy: [`SECURITY.md`](https://github.com/Raghav549/Peacock/blob/main/SECURITY.md)
+Review the [native code boundary](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/SECURITY.md) before executing compiled programs. Restricting compiler inputs does not restrict OS permissions at runtime.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Runtime](https://github.com/Raghav549/Peacock/wiki/Runtime) · [Contributing](https://github.com/Raghav549/Peacock/wiki/Contributing)
+
+Reference: [`docs/security/capabilities.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/security/capabilities.md)
+· Policy: [`SECURITY.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/SECURITY.md)
 
 ## Threat model in one paragraph
 
@@ -66,4 +70,4 @@ Security issues: use
 [private advisories](https://github.com/Raghav549/Peacock/security/advisories/new)
 — never a public issue.
 
-**Next:** [CLI Reference](CLI-Reference.md) · [Contributing](Contributing.md)
+**Next:** [CLI Reference](https://github.com/Raghav549/Peacock/wiki/CLI-Reference) · [Contributing](https://github.com/Raghav549/Peacock/wiki/Contributing)

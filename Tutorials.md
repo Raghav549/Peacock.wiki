@@ -1,6 +1,10 @@
 # Tutorials
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [Language Syntax](Language-Syntax.md)
+Try `python -m peacock run examples/historical_math.सूत्र` to reproduce the [historical algorithm examples](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/mathematics.md).
+
+After the tour, build the [direct module example](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/language/modules.md) and compare its squares, cubes and record fields with the [native transcript](https://github.com/Raghav549/Peacock/raw/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/assets/screenshots/native.png).
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Getting Started](https://github.com/Raghav549/Peacock/wiki/Getting-Started) · [Language Syntax](https://github.com/Raghav549/Peacock/wiki/Language%E2%80%90Syntax)
 
 Work through these in order; every command is copy-pasteable from the repo root.
 
@@ -12,7 +16,7 @@ Work through these in order; every command is copy-pasteable from the repo root.
 ```
 
 `tour` covers structs, lists, loops, ranges, try/catch, assertions and string
-methods — map each construct back to [Language Syntax](Language-Syntax.md).
+methods — map each construct back to [Language Syntax](https://github.com/Raghav549/Peacock/wiki/Language%E2%80%90Syntax).
 
 ## 2. Train a neural net (15 min)
 
@@ -46,7 +50,7 @@ Shows matmul `[[3.5],[7.5]]` and **autodiff vs closed-form max abs difference 0.
 ```
 
 A 2-layer encoder trained on a synthetic sequence task. Compare with
-[Transformers](Transformers.md).
+[Transformers](https://github.com/Raghav549/Peacock/wiki/Transformers-%26-Attentions).
 
 ## 5. Render an image (10 min)
 
@@ -81,7 +85,7 @@ Then explore colour: `./bin/peacock run examples/colour_lab.सूत्र`
 ./bin/peacock व्याकरण संधि राम इन्द्रः        # रामेन्द्रः
 ```
 
-3,983-sūtra corpus, 20 executable sandhi rules — see [Sanskrit Grammar](Sanskrit-Grammar.md).
+3,983-sūtra corpus, 20 executable sandhi rules — see [Sanskrit Grammar](https://github.com/Raghav549/Peacock/wiki/Sanskrit%E2%80%90Grammer).
 
 ## 9. Ship bytecode (5 min)
 
@@ -94,9 +98,9 @@ Then explore colour: `./bin/peacock run examples/colour_lab.सूत्र`
 ## 10. Prove it (10 min)
 
 ```bash
-./bin/peacock test      # 788 tests, ~85 s
+./bin/peacock test      # full regression suite
 ./bin/peacock bench
 ./bin/peacock fuzz --iterations 200 --seed 1
 ```
 
-**Next:** [Troubleshooting](Troubleshooting.md) · [Contributing](Contributing.md)
+**Next:** [Troubleshooting](https://github.com/Raghav549/Peacock/wiki/Troubleshooting) · [Contributing](https://github.com/Raghav549/Peacock/wiki/Contributing)

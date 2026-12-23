@@ -1,6 +1,10 @@
 # Graphics
 
-[Home](Home.md) · [AI Engine](AI-Engine.md) · [Tutorials](Tutorials.md)
+[Native spectral output](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/gallery.md) shows the C bootstrap rendering 640 × 240 pixels without a display.
+
+The [render gallery](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/gallery.md) includes the Aurora canvas, two 3D scenes, spectral bands and a presentation frame. These run on the reference frontend.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [AI Engine](https://github.com/Raghav549/Peacock/wiki/AI-engine) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)
 
 Four sub-systems, all pure CPU Python, all driven from `.सूत्र`.
 
@@ -31,17 +35,45 @@ Try it: `./bin/peacock colour <value>` and `examples/colour_lab.सूत्र`
 - Demo: `./bin/peacock run examples/ui_builder.सूत्र --grant सञ्चय --root .`
   emits `examples/out/ui.html`.
 
+## Spectral colour — `frontend/spectral.py`
+
+- CIE 1931 2° colour matching from the Wyman, Sloan & Shirley (2013) multi-lobe
+  Gaussian fit; Planck black-body radiance; an immutable discrete `Spectrum`
+  with CMF integration and CAT02-adapted reflectance colour.
+- `रङ्ग.तरङ्गदैर्घ्य(nm)` (monochromatic wavelength) and `रङ्ग.तापक्रम(K)`
+  (black-body temperature) return normalised display colours.
+- Metameric reflectance reconstruction (bounded projected-gradient least
+  squares) and single-constant Kubelka-Munk pigment mixing. The D65 illuminant
+  is the 6504 K black-body approximation, not the daylight spectrum.
+- Demo: `./bin/peacock run examples/colour_spectral.सूत्र --grant सञ्चय --root .`
+  writes `docs/assets/screenshots/spectral_colour.png`.
+
+![Spectral colour bands](https://github.com/Raghav549/Peacock/raw/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/assets/screenshots/spectral_colour.png)
+
 ## Scene3D & motion
 
-- CPU meshes, perspective projection, depth buffering, coloured lights —
-  `examples/scene3d.सूत्र` renders **588 triangles** (`examples/out/scene3d.png`).
+- CPU triangle renderer with smooth vertex normals, Cook-Torrance/GGX
+  direct lighting, roughness/metallic/specular materials, procedural
+  checker/stripes patterns, torus and procedural height-field terrain
+  meshes, sky gradients, depth-map shadows (first four lights, 100° cone),
+  1–4× supersampling and scene-linear exposure.
+- `examples/scene3d.सूत्र` renders **588 triangles** (`examples/out/scene3d.png`).
+- `examples/spectral_scene.सूत्र` renders a 480×300 sunset terrain with
+  **3,164 triangles**, 2×2 supersampling, shadow maps and ACES tone mapping:
+  `docs/assets/screenshots/spectral_scene.png`.
 - Motion: easing, springs, timelines, layout animation, physics — used by
   `examples/present.सूत्र --present out/preview`, which writes frame pipelines
   (see `out/preview/`).
 
+![Spectral sunset terrain](https://github.com/Raghav549/Peacock/raw/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/assets/screenshots/spectral_scene.png)
+
+Not implemented: UV image textures, image-based lighting, ray tracing,
+GPU 3-D, skeletal animation, particles. Rendering shades RGB albedos; it is
+not a spectral path tracer.
+
 ## Grants involved
 
 Rendering to disk needs `--grant सञ्चय` (files) and/or `--grant दृश्य`
-(display/presentation) — see [Security](Security.md).
+(display/presentation) — see [Security](https://github.com/Raghav549/Peacock/wiki/security).
 
-**Next:** [Tutorials](Tutorials.md) · [CLI Reference](CLI-Reference.md)
+**Next:** [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials) · [CLI Reference](https://github.com/Raghav549/Peacock/wiki/CLI-Reference)

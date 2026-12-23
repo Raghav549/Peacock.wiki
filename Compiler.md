@@ -1,9 +1,13 @@
 # Compiler
 
-[Home](Home.md) · [Runtime](Runtime.md) · [Language Syntax](Language-Syntax.md)
+For a Linux x86-64 fixed point without Python or C, follow the [standalone build](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/sankalak.md).
 
-Deep reference: [`docs/compiler/bytecode.md`](https://github.com/Raghav549/Peacock/blob/main/docs/compiler/bytecode.md)
-and [`docs/compiler/bootstrap.md`](https://github.com/Raghav549/Peacock/blob/main/docs/compiler/bootstrap.md).
+The [self-compiling subset](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/bootstrap/README.md) lowers typed instructions to C and verifies repeated emission. The pipeline below targets the reference VM.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Runtime](https://github.com/Raghav549/Peacock/wiki/Runtime) · [Language Syntax](https://github.com/Raghav549/Peacock/wiki/Language%E2%80%90Syntax)
+
+Deep reference: [`docs/compiler/bytecode.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/compiler/bytecode.md)
+and [`docs/compiler/bootstrap.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/compiler/bootstrap.md).
 
 ## Pipeline
 
@@ -71,7 +75,7 @@ constants and a SHA-256 digest produced by `peacock build`:
 AST-derived checks through `selfhost/type_model.सूत्र` inside the VM. Disagreement
 is an internal compiler error. JSON stats expose `selfhost_type_cases` and
 friends. This is part of the **self-hosting migration**, not yet the default path
-— see [Roadmap & Status](Roadmap-and-Status.md).
+— see [Roadmap & Status](https://github.com/Raghav549/Peacock/wiki/Roadmap-%26-Status).
 
 ## Bootstrap boundary
 
@@ -80,4 +84,4 @@ The compiler is written in pure Python (`peacock/`), dependency-free, and is a
 (tokenizer, parser, type model, bytecode…) achieve pipeline-digest parity for
 stages they cover; Python remains authoritative until the migration completes.
 
-**Next:** [Runtime](Runtime.md) · [CLI Reference](CLI-Reference.md)
+**Next:** [Runtime](https://github.com/Raghav549/Peacock/wiki/Runtime) · [CLI Reference](https://github.com/Raghav549/Peacock/wiki/CLI-Reference)

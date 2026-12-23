@@ -1,6 +1,10 @@
 # Getting Started
 
-[Home](Home.md) · [Tutorials](Tutorials.md) · [CLI Reference](CLI-Reference.md)
+Use `python -m peacock version` from the checkout to distinguish the 0.15.0 toolchain from language 0.4.
+
+For the native subset use [the seed build](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/bootstrap/README.md). The Python prerequisites below cover the full reference CLI.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials) · [CLI Reference](https://github.com/Raghav549/Peacock/wiki/CLI-Reference)
 
 ## Requirements
 
@@ -54,7 +58,7 @@ grant on both sides (source declaration *and* host flag):
 ./bin/peacock run app.सूत्र --grant सञ्जाल    # network
 ```
 
-Details: [Security](Security.md).
+Details: [Security](https://github.com/Raghav549/Peacock/wiki/security).
 
 ## Run the bundled examples
 
@@ -73,12 +77,12 @@ All 21 examples pass `./bin/peacock check`.
 ## Verify your checkout
 
 ```bash
-./bin/peacock test          # 788 tests, ~85 s (2 env-gated skips)
+./bin/peacock test          # full regression suite
 ./bin/peacock bench         # performance report
 ./bin/peacock fuzz --iterations 200 --seed 1
 ```
 
 ## Next steps
 
-- [Language Syntax](Language-Syntax.md) · [Tutorials](Tutorials.md)
-- [CLI Reference](CLI-Reference.md) · [Troubleshooting](Troubleshooting.md)
+- [Language Syntax](https://github.com/Raghav549/Peacock/wiki/Language%E2%80%90Syntax) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)
+- [CLI Reference](https://github.com/Raghav549/Peacock/wiki/CLI-Reference) · [Troubleshooting](https://github.com/Raghav549/Peacock/wiki/Troubleshooting)

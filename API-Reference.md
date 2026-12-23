@@ -1,6 +1,10 @@
 # API Reference
 
-[Home](Home.md) · [CLI Reference](CLI-Reference.md) · [AI Engine](AI-Engine.md)
+The reference command inventory and signatures are checked by `python tools/verify_command_catalog.py`. See the [generated registry](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/research/commands.md).
+
+For an installed wheel, locate shipped PEACOCK sources through peacock.sources. Native library callers must copy error strings before unloading the DLL.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [CLI Reference](https://github.com/Raghav549/Peacock/wiki/CLI-Reference) · [AI Engine](https://github.com/Raghav549/Peacock/wiki/AI-engine)
 
 PEACOCK embeds in Python via the `peacock` package (install from GitHub; pure
 stdlib). Below: the stable integration surfaces. For internals, read the
@@ -10,15 +14,31 @@ module docstrings — they are part of the evidence trail.
 
 ```
 peacock/
-  cli.py            # every CLI command (cmd_* functions)
+  peacock/          # package and CLI
   compiler/         # lexer, parser, types, PIR, bytecode, verifier
   runtime/          # VM, frames, faults, host policy
+  math/             # 2,185-symbol registry + 1,153 expanded commands
   intelligence/     # tensors, autodiff, layers, training, agents
   frontend/         # colour, canvas, ui, scene3d, motion
   vyakarana/        # sūtra corpus + derivation engine
-  intelligence/…    # attention/transformers
   tools/            # bench, fuzz, bootstrap, package
 ```
+
+## Mathematics (0.15.0, Python reference)
+
+```python
+from peacock.math import symbols
+from peacock.math import catalog
+
+symbol = symbols.lookup("क")        # Āryabhaṭa syllable for 1
+assert symbols.evaluate(symbol) == 1
+assert catalog.invoke("anka.abhaajya_1", []) == 2
+assert catalog.invoke("tarka.satyatrika_6", [False, False, True]) is True
+```
+
+The 2,185-symbol registry and 1,153 expanded `अङ्क`/`तर्क` commands are
+implemented by the Python reference compiler/VM. The standalone सङ्कलक
+compiler's portable library remains at the original 174 catalogued natives.
 
 ## Compile & run (embedding)
 
@@ -74,13 +94,13 @@ offline. Provenance and licences: `peacock/vyakarana/data/PROVENANCE.md`.
 
 - `check --json`, `audit --json`, `bench --json`, `fuzz --json` emit
   machine-readable reports.
-- Exit codes and full flag list: [`docs/cli.md`](https://github.com/Raghav549/Peacock/blob/main/docs/cli.md).
+- Exit codes and full flag list: [`docs/cli.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/cli.md).
 
 ## Versioning contract
 
-- Package version: `peacock.__version__` (currently `0.5.0`).
+- Package version: `peacock.__version__` (currently `0.15.0`).
 - Language version: `peacock.LANGUAGE_VERSION` (`"0.4"`).
 - Bytecode images carry `compiler_version` + `language_version`; the verifier
   rejects mismatches.
 
-**Next:** [Contributing](Contributing.md) · [Troubleshooting](Troubleshooting.md)
+**Next:** [Contributing](https://github.com/Raghav549/Peacock/wiki/Contributing) · [Troubleshooting](https://github.com/Raghav549/Peacock/wiki/Troubleshooting)

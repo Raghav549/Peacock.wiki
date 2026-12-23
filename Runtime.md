@@ -1,8 +1,12 @@
 # Runtime
 
-[Home](Home.md) · [Compiler](Compiler.md) · [Security](Security.md)
+In the C bootstrap, child calls inherit computation grants. Returning restores the parent scope. See [execution profiles](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/runtime/execution.md).
 
-Reference: [`docs/runtime/execution.md`](https://github.com/Raghav549/Peacock/blob/main/docs/runtime/execution.md).
+The [native runtime](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/native.md) links directly into compiled programs. Native executables run outside the bytecode VM and its capability checks.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Compiler](https://github.com/Raghav549/Peacock/wiki/Compiler) · [Security](https://github.com/Raghav549/Peacock/wiki/security)
+
+Reference: [`docs/runtime/execution.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/runtime/execution.md).
 
 ## Model
 
@@ -50,4 +54,4 @@ No randomness unless the program seeds a dataset/model initialiser. No
 source-level wall-clock API. Host network/UI events are explicitly external
 inputs. Same seed ⇒ same trace — this underpins the fuzz and benchmark suites.
 
-**Next:** [Security](Security.md) · [AI Engine](AI-Engine.md)
+**Next:** [Security](https://github.com/Raghav549/Peacock/wiki/security) · [AI Engine](https://github.com/Raghav549/Peacock/wiki/AI-engine)

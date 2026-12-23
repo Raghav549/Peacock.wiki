@@ -1,6 +1,10 @@
 # Sanskrit Grammar
 
-[Home](Home.md) · [Language Syntax](Language-Syntax.md) · [Tutorials](Tutorials.md)
+The [primary-text ledger](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/research/primary-texts.md) distinguishes sourced terminology from modern PEACOCK conventions.
+
+Choose the grammar sample in the playground for sandhi, a numbered rule lookup and a data count. Its source is tested against the packaged reference library.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Language Syntax](https://github.com/Raghav549/Peacock/wiki/Language%E2%80%90Syntax) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)
 
 ## Design position (read this first)
 
@@ -8,12 +12,12 @@ PEACOCK is a formal language **written with Sanskrit vocabulary**. It is *not* a
 parser for unrestricted Sanskrit prose, not a complete computational
 *Aṣṭādhyāyī*, and not a claim that classical grammar solves programming-language
 design. Every analogy has an explicit implementation boundary — detailed in
-[`docs/language/sanskrit.md`](https://github.com/Raghav549/Peacock/blob/main/docs/language/sanskrit.md).
+[`docs/language/sanskrit.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/language/sanskrit.md).
 
 - Language name: **PEACOCK / मयूर**.
 - Reserved vocabulary is Sanskrit; operators/punctuation remain ASCII.
 - The normative grammar (EBNF, types, capabilities, limits) is
-  [`SPECIFICATION.md`](https://github.com/Raghav549/Peacock/blob/main/SPECIFICATION.md).
+  [`SPECIFICATION.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/SPECIFICATION.md).
 
 ## The व्याकरण engine
 
@@ -48,7 +52,7 @@ fully offline.
 
 Native calls include `व्याकरण.सूत्र()`, `व्याकरण.संधि()`, `व्याकरण.नियमप्रयोग()`
 (ordered derivation trace with conflict log) and `व्याकरण.अधिकारविस्तार()`.
-See [`docs/language/vyakarana.md`](https://github.com/Raghav549/Peacock/blob/main/docs/language/vyakarana.md).
+See [`docs/language/vyakarana.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/language/vyakarana.md).
 
 ## Vocabulary conventions in the language
 
@@ -71,6 +75,6 @@ See [`docs/language/vyakarana.md`](https://github.com/Raghav549/Peacock/blob/mai
 - Pāṇinian inspiration is structural (अधिकāra-style context, pratyāhāra
   compactness); it is **not** a claim of Aṣṭādhyāyī completeness.
 - The full executable grammar beyond the 20 sandhi rules remains roadmap work —
-  see [Roadmap & Status](Roadmap-and-Status.md).
+  see [Roadmap & Status](https://github.com/Raghav549/Peacock/wiki/Roadmap-%26-Status).
 
-**Next:** [Language Syntax](Language-Syntax.md) · [Tutorials](Tutorials.md)
+**Next:** [Language Syntax](https://github.com/Raghav549/Peacock/wiki/Language%E2%80%90Syntax) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)

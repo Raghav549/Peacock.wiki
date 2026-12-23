@@ -1,6 +1,8 @@
 # Transformers & Attention
 
-[Home](Home.md) · [AI Engine](AI-Engine.md) · [Tutorials](Tutorials.md)
+Use `python -m peacock check examples/transformer_demo.सूत्र --strict-source` to validate the model example. The bootstrap VM also runs this example. The full Python API is described below.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [AI Engine](https://github.com/Raghav549/Peacock/wiki/AI-engine) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)
 
 The transformer stack is implemented **twice, cross-checked**: a Python-authoritative
 engine (`peacock/intelligence/`) and a `.सूत्र` DSL that compiles to it. Tests live
@@ -61,6 +63,6 @@ from peacock.intelligence import (
   devices (one of the two suite skips).
 - The selfhost IR has not yet caught up with the full decoder/cross/causal DSL —
   Python remains authoritative for those paths (see
-  [Roadmap & Status](Roadmap-and-Status.md)).
+  [Roadmap & Status](https://github.com/Raghav549/Peacock/wiki/Roadmap-%26-Status)).
 
-**Next:** [AI Engine](AI-Engine.md) · [Graphics](Graphics.md) · [Tutorials](Tutorials.md)
+**Next:** [AI Engine](https://github.com/Raghav549/Peacock/wiki/AI-engine) · [Graphics](https://github.com/Raghav549/Peacock/wiki/Graphics) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)

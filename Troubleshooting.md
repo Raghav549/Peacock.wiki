@@ -1,6 +1,10 @@
 # Troubleshooting
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [CLI Reference](CLI-Reference.md)
+An installed OpenCL loader can report zero available platforms. Choose the CPU backend when no supported GPU or accelerator is available.
+
+If native tests skip for missing cc, point PEACOCK_ZIG at zig.exe before launching unittest. For a mismatched seed inspect line endings and compare build/native/one.c with two.c.
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Getting Started](https://github.com/Raghav549/Peacock/wiki/Getting-Started) · [CLI Reference](https://github.com/Raghav549/Peacock/wiki/CLI-Reference)
 
 ## Installation & startup
 
@@ -34,7 +38,7 @@ host backend, or write frames with `--grant सञ्चय --root .`.
 **File not found inside sandbox**
 Path resolved against `--root`, not your shell cwd. Pass `--root .` from the
 repo root, or use paths under the sandbox root. Traversal/absolute-path escapes
-are rejected by design — see [Security](Security.md).
+are rejected by design — see [Security](https://github.com/Raghav549/Peacock/wiki/security).
 
 ## Compilation
 
@@ -82,4 +86,4 @@ form; search instead: `./bin/peacock व्याकरण अन्वेषय
 3. Open a bug with the templates — include `peacock version` output and a
    minimal `.सूत्र` reproduction.
 
-**Next:** [Contributing](Contributing.md) · [Home](Home.md)
+**Next:** [Contributing](https://github.com/Raghav549/Peacock/wiki/Contributing) · [Home](https://github.com/Raghav549/Peacock/wiki/Home)

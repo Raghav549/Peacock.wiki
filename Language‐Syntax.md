@@ -1,8 +1,10 @@
 # Language Syntax
 
-[Home](Home.md) · [Sanskrit Grammar](Sanskrit-Grammar.md) · [Tutorials](Tutorials.md)
+For a portable syntax sample compare examples/tour.सूत्र with its [native output](https://github.com/Raghav549/Peacock/raw/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/assets/screenshots/native.png). Use --strict-source when checking new identifiers.
 
-Normative authority: [`SPECIFICATION.md`](https://github.com/Raghav549/Peacock/blob/main/SPECIFICATION.md).
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Sanskrit Grammar](https://github.com/Raghav549/Peacock/wiki/Sanskrit%E2%80%90Grammer) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)
+
+Normative authority: [`SPECIFICATION.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/SPECIFICATION.md).
 This page is a friendly map of the **implemented 0.4 subset**.
 
 ## Source files
@@ -56,7 +58,7 @@ This page is a friendly map of the **implemented 0.4 subset**.
 ```
 
 `अन्तе { … }` is finalisation (cleanup runs inner-to-outer; see
-[Runtime](Runtime.md)).
+[Runtime](https://github.com/Raghav549/Peacock/wiki/Runtime)).
 
 ## Declarations
 
@@ -68,13 +70,13 @@ This page is a friendly map of the **implemented 0.4 subset**.
 ## AI DSL (implemented)
 
 ```text
-प्रतिमान XorNet {              // model declaration
+प्रतिमान विषमयोगजालम् {              // model declaration
     निवेश क्ष: आयाम<दशमलव३२, [२]>
     निर्गम य: आयाम<दशमलव३२, [२]>
     क्रम { सघन(एककानि: ८, सक्रियण: धनाङ्क)  सघन(एककानि: २) }
 }
 
-अभ्यास XorTraining {           // training declaration
+अभ्यास विषमयोगाभ्यासः {           // training declaration
     उद्देश्य: "अन्तरएन्ट्रॉपी"
     अनुकूलक: "आदम"
     आवृत्ति: ४००  अधिगमदर: ०.०५  बीज: ७
@@ -82,11 +84,12 @@ This page is a friendly map of the **implemented 0.4 subset**.
 ```
 
 Layers in `क्रम`: `सघन` (dense), `एकाग्रता` (attention), `सामान्यीकरण`
-(LayerNorm), `रूपान्तरक` (transformer block). See [Transformers](Transformers.md).
+(LayerNorm), `रूपान्तरक` (transformer block). See [Transformers](https://github.com/Raghav549/Peacock/wiki/Transformers-%26-Attentions).
 
 ## Capabilities in source
 
 ```text
+उपयोग सञ्चय
 कार्य मुख्य() -> एकक {
     अधिकार सञ्चय;            // static declaration, required
     सञ्चय.पाठ्यलेखन("out.txt", "सिद्धम्");
@@ -97,7 +100,7 @@ Layers in `क्रम`: `सघन` (dense), `एकाग्रता` (atten
 
 Valid patterns and traps (empty-list annotations, `--grant` pairing, sandbox
 roots) are collected in
-[`docs/language/idioms.md`](https://github.com/Raghav549/Peacock/blob/main/docs/language/idioms.md)
-and demonstrated by [`examples/tour.सूत्र`](https://github.com/Raghav549/Peacock/blob/main/examples/tour.सूत्र).
+[`docs/language/idioms.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/language/idioms.md)
+and demonstrated by [`examples/tour.सूत्र`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/examples/tour.सूत्र).
 
-**Next:** [Sanskrit Grammar](Sanskrit-Grammar.md) · [Compiler](Compiler.md) · [Tutorials](Tutorials.md)
+**Next:** [Sanskrit Grammar](https://github.com/Raghav549/Peacock/wiki/Sanskrit%E2%80%90Grammer) · [Compiler](https://github.com/Raghav549/Peacock/wiki/Compiler) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)

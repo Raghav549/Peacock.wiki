@@ -1,9 +1,17 @@
 # CLI Reference
 
-[Home](Home.md) · [Getting Started](Getting-Started.md) · [Security](Security.md)
+## Native .सूत्र commands
+
+For older binaries download the [0.14 preview](https://github.com/Raghav549/Peacock/releases/tag/v0.14.0-preview.1). In the extracted directory use `./peacockvm examples/modules/main.सूत्र` or `.\peacockvm.exe examples/modules/main.सूत्र` on Windows. The native subset handles transitive local imports with no PowerShell launcher. The [native guide](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/bootstrap/README.md) covers परीक्षस्व, प्रारूपय, निरीक्षस्व, सङ्कलय, विवृणु, निष्पादय and पदसीमा.
+
+## Reference CLI
+
+For Zig-backed native builds set PEACOCK_ZIG to the Zig executable. For a build with no Python CLI see the [seed instructions](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/bootstrap/README.md).
+
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Getting Started](https://github.com/Raghav549/Peacock/wiki/Getting-Started) · [Security](https://github.com/Raghav549/Peacock/wiki/security)
 
 Entry point: `./bin/peacock` (POSIX) or `bin/peacock.cmd` (Windows). Full manual:
-[`docs/cli.md`](https://github.com/Raghav549/Peacock/blob/main/docs/cli.md).
+[`docs/cli.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/cli.md).
 
 ```
 peacock <command> [options]
@@ -45,7 +53,7 @@ peacock <command> [options]
 ```
 
 Grants compose: `./bin/peacock run app.सूत्र --grant सञ्चय --grant दृश्य --root .`
-See [Security](Security.md) for the three-layer model.
+See [Security](https://github.com/Raghav549/Peacock/wiki/security) for the three-layer model.
 
 ## Grammar operations (no grants needed)
 
@@ -71,4 +79,4 @@ See [Security](Security.md) for the three-layer model.
 ./bin/peacock fuzz --iterations 200 --seed 1
 ```
 
-**Next:** [Troubleshooting](Troubleshooting.md) · [API Reference](API-Reference.md)
+**Next:** [Troubleshooting](https://github.com/Raghav549/Peacock/wiki/Troubleshooting) · [API Reference](https://github.com/Raghav549/Peacock/wiki/API-Reference)

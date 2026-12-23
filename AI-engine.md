@@ -1,9 +1,11 @@
 # AI Engine
 
-[Home](Home.md) · [Transformers](Transformers.md) · [Runtime](Runtime.md)
+Use the [reference run](https://github.com/Raghav549/Peacock/raw/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/assets/screenshots/terminal.png) to check XOR output. The C bootstrap runs XOR training. Use the reference runtime for the complete API.
 
-Reference: [`docs/ai-engine/tensors.md`](https://github.com/Raghav549/Peacock/blob/main/docs/ai-engine/tensors.md)
-· [`docs/ai-engine/agents.md`](https://github.com/Raghav549/Peacock/blob/main/docs/ai-engine/agents.md)
+[Home](https://github.com/Raghav549/Peacock/wiki/Home) · [Transformers](https://github.com/Raghav549/Peacock/wiki/Transformers-%26-Attentions) · [Runtime](https://github.com/Raghav549/Peacock/wiki/Runtime)
+
+Reference: [`docs/ai-engine/tensors.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/ai-engine/tensors.md)
+· [`docs/ai-engine/agents.md`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/docs/ai-engine/agents.md)
 
 `peacock/intelligence/` is an **original CPU implementation** — no NumPy, no
 PyTorch, no third-party dependencies.
@@ -38,7 +40,7 @@ to the **`.ज्ञान`** model format.
 ## Training DSL in `.सूत्र`
 
 ```text
-अभ्यास XorTraining {
+अभ्यास विषमयोगाभ्यासः {
     उद्देश्य: "अन्तरएन्ट्रॉपी"
     अनुकूलक: "आदम"
     आवृत्ति: ४००
@@ -77,6 +79,6 @@ schema-checked and bounded — see `docs/ai-engine/agents.md`.
 | Train XOR 100 epochs | 29.54 ms |
 | VM execution | 2,746,295 steps/s |
 
-Raw JSON: [`benchmarks/reference-machine.json`](https://github.com/Raghav549/Peacock/blob/main/benchmarks/reference-machine.json).
+Raw JSON: [`benchmarks/reference-machine.json`](https://github.com/Raghav549/Peacock/blob/e769e424a1174fab6b5d8208b21c30563abfd5cd/benchmarks/reference-machine.json).
 
-**Next:** [Transformers](Transformers.md) · [Tutorials](Tutorials.md)
+**Next:** [Transformers](https://github.com/Raghav549/Peacock/wiki/Transformers-%26-Attentions) · [Tutorials](https://github.com/Raghav549/Peacock/wiki/Tutorials)
